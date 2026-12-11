@@ -1,0 +1,7 @@
+reviews:
+  auto_approvals:
+    enabled: true
+  auto_review:
+    enabled: true
+    base_branches:
+      - '^codex/ship-e2e-20261211-6e47a21a-base$'
